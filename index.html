@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amaan KA Store</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      background: rgba(0,0,0,0.8);
+      border-bottom: 2px solid orange;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: orange;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    header nav a {
+      color: #fff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    header nav a:hover {
+      color: orange;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+      background: linear-gradient(to right, #ff6600, #cc5200, #000);
+      color: #fff;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: orange;
+      color: #000;
+      padding: 0.8rem 1.8rem;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #ff8533;
+      transform: scale(1.05);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      padding: 3rem;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,165,0,0.4);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0px 10px 20px rgba(255, 165, 0, 0.4);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 1rem;
+    }
+
+    .card-content h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-content p {
+      color: orange;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 1.5rem;
+      border-top: 2px solid orange;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>AMAAN KA STORE</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Shop the Future of Tech</h2>
+    <p>Premium gadgets, unbeatable prices</p>
+    <button class="btn">Start Shopping</button>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Smart Watch">
+      <img src="itachi-uchiha-iphone-high-resolution-lemguuh7rz2wyx8k.jpg" alt="">
+      
+      <div class="card-content">
+        <h3>ITACHI UCHIHA</h3>
+        <p>$100</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Wireless Headphones">
+      <div class="card-content">
+        <h3>Wireless Headphones</h3>
+        <p>$149</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Gaming Mouse">
+      <div class="card-content">
+        <h3>Gaming Mouse</h3>
+        <p>$79</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="image.jpg" alt="Laptop Backpack">
+      <div class="card-content">
+        <h3>Laptop Backpack</h3>
+        <p>$99</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 OrangeStore. All rights reserved.</p>
+  </footer>
+</body>
+</html>
